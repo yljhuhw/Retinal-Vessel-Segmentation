@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Dataset
+/datasets/DRIVE/
+
+# Model checkpoints
+/checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Generated experimental outputs
+/results/
+/figures/
+/Result/
+/Figures/
+
+# Logs and temporary files
+*.log
+*.tmp
